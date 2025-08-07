@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+openai
+faiss-cpu
+langchain
+pypdf
+python-docx
+tiktoken
+pinecone-client
+psycopg2-binary
+python-multipart
+pydantic
+python-dotenv
+fitz
+docx
